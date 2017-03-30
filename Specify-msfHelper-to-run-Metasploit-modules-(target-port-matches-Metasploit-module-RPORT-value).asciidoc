@@ -1,4 +1,4 @@
-((*((*root@kali:/code# python msfHelper.py 172.16.173.182 -i -e ports*))*))
+root@kali:/code# python msfHelper.py 172.16.173.182 -i -e ports
 
 [*] Launching Metasploit msfrpcd
 [*] MSGRPC starting on 127.0.0.1:55553 (NO SSL):Msg...
