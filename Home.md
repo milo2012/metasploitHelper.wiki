@@ -1,10 +1,50 @@
 ```
-$  sudo python msfHelper1.py  nmap__190723_132536.xml  
+$  sudo python msfHelper1.py 172.16.164.218 
 [*] Launching Metasploit msfrpcd
 [*] Reading from msfHelper.db
 [*] Loaded 474 URI paths from msfHelper.db
-
 [*] Loaded 2982 modules from Metasploit
+
+[*] Running nmap against target: 172.16.164.218
+Starting Nmap 7.70 ( https://nmap.org ) at 2019-07-23 21:13 +08
+Nmap scan report for 172.16.164.218
+Host is up (0.00047s latency).
+Not shown: 304 filtered ports
+Some closed ports may be reported as filtered due to --defeat-rst-ratelimit
+PORT     STATE SERVICE     VERSION
+21/tcp   open  ftp         vsftpd 2.3.4
+22/tcp   open  ssh         OpenSSH 4.7p1 Debian 8ubuntu1 (protocol 2.0)
+23/tcp   open  telnet      Linux telnetd
+25/tcp   open  smtp        Postfix smtpd
+80/tcp   open  http        Apache httpd 2.2.8 ((Ubuntu) DAV/2)
+110/tcp  open  tcpwrapped
+111/tcp  open  rpcbind     2 (RPC #100000)
+139/tcp  open  netbios-ssn Samba smbd 3.X - 4.X (workgroup: WORKGROUP)
+143/tcp  open  tcpwrapped
+445/tcp  open  netbios-ssn Samba smbd 3.X - 4.X (workgroup: WORKGROUP)
+512/tcp  open  exec        netkit-rsh rexecd
+513/tcp  open  login       OpenBSD or Solaris rlogind
+514/tcp  open  tcpwrapped
+1099/tcp open  rmiregistry GNU Classpath grmiregistry
+2049/tcp open  nfs         2-4 (RPC #100003)
+3306/tcp open  mysql       MySQL 5.0.51a-3ubuntu5
+3632/tcp open  distccd     distccd v1 ((GNU) 4.2.4 (Ubuntu 4.2.4-1ubuntu4))
+5432/tcp open  postgresql  PostgreSQL DB 8.3.0 - 8.3.7
+5900/tcp open  vnc         VNC (protocol 3.3)
+6000/tcp open  X11         (access denied)
+6667/tcp open  irc         UnrealIRCd
+8787/tcp open  drb         Ruby DRb RMI (Ruby 1.8; path /usr/lib/ruby/1.8/drb)
+MAC Address: 00:0C:29:8F:8F:95 (VMware)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: general purpose
+Running: Linux 2.6.X
+OS CPE: cpe:/o:linux:linux_kernel:2.6
+OS details: Linux 2.6.9 - 2.6.33
+Network Distance: 1 hop
+Service Info: Hosts:  metasploitable.localdomain, localhost, irc.Metasploitable.LAN; OSs: Unix, Linux; CPE: cpe:/o:linux:linux_kernel
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 15.68 seconds
 
 [List of Unique Service Banners]
 --------  ----------------------------------------------------------------------------
