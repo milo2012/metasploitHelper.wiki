@@ -1,3 +1,4 @@
+```
 $  sudo python msfHelper1.py  nmap__190723_132536.xml  
 [*] Launching Metasploit msfrpcd
 [*] Reading from msfHelper.db
@@ -1619,3 +1620,4 @@ Host                 Module
 -------------------  ----------------------------------
 172.16.164.218:139   exploit/multi/samba/usermap_script
 172.16.164.218:1099  exploit/multi/misc/java_rmi_server
+```
